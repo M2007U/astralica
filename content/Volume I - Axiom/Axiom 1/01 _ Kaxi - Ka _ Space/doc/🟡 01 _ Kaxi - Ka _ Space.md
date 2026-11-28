@@ -1,7 +1,7 @@
 
 ![[Kaxi.png|100]]![[empty_128.png|50]]![[c-63-k.png|25]]![[v-870-a.png|50]]![[c-41-x.png|25]]![[v-160-i.png|50]]
 
-The symbol is derived from the 3 perpendicular axes in a euclidian environment.
+The symbol is derived from the 3 perpendicular axes in a euclidean environment.
 If you are familiar with Unity or Blender or 3D modeling software, you usually see that as a gizmo.
 
 This symbol can represent "position" or "direction".
@@ -60,7 +60,7 @@ Since Astralica aims for precision and "anti-ambiguity", one approach is to have
 just like how we have "KaxiRæ" and "KaxiRa" here.
 
 >[!example]
->In a later chapter "Tæga - Noun", to turn a phrase or event into a noun, we will wrap the phrase or event with
+>In a later chapter [[🟡 01 _ Tæga - Tæ _ Noun]] , to turn a phrase or event into a noun, we will wrap the phrase or event with
 > /TæRæf/ ... /TæRaf/
 > 
 > both /TæRæf/ and /TæRaf/ are derived from /Tæga/ which refers to "a tag", or "a name", or "a noun"
@@ -72,8 +72,6 @@ just like how we have "KaxiRæ" and "KaxiRa" here.
 ## Back at Mah Days ~
 
 Back in 2022 January 10, left right up down front back inside between outside all use to have different pronounciations :
-
-æŋɁ
 
 | EN     | ZH         | JP      | Pass 1     | Pass 2  | Pass 3 |
 | ------ | ---------- | ------- | ---------- | ------- | ------ |

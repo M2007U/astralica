@@ -23,7 +23,7 @@ most of the /ptk/ are extremely aspirated
 # yo watch your mouth ~
 
 Qionpa has a lot of vulgar concepts and words
-mainly Qion people extremely care of bloodline
+mainly Qion people extremely care about their bloodline
 most of the vulgar words are usually related to
 - wife/husband, parents, grandparents
 - anccesstors

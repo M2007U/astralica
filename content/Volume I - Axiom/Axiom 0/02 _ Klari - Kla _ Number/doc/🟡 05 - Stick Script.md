@@ -3,7 +3,7 @@
 The Stick Script is heavily inspired by the IK writing system, which is in base20.
 Here we take the concept and apply it to Astralica,
 
-This makes addition, subtraction and sometimes multiplication and division easier relative easier to other scripts.
+This makes addition, subtraction and sometimes multiplication and division easier relative to other scripts.
 
 Here, a horizontal stick is 1, a vertical stick is 4
 

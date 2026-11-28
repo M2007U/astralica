@@ -5,6 +5,9 @@ disect :
 3. [[🟡 02 - Demonstrative Objects - 2026.02]]
 4. [[🔵 anatanyæki]] : "onion"
 
+literal
+"be the onion !"
+
 translation :
 "stay strong, do not give up"
 

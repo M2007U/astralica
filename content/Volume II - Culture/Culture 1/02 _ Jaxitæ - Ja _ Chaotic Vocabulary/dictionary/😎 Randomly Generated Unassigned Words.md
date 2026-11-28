@@ -1,12 +1,1 @@
-ranak
-fuko
-tuæti
-kixæya
-viamæk
-isio
-yusi
-joda
-nionz
-kiyawæx
-vælkder
-
+anja anra anta dæntixa fara fiara fuko hala haximatæ hikira hikirakasa hiyakari hiyari hostunatæn hoŋkufsstæn hoŋkufstæn hæntorana isio iwa jaken jakentag joda kasa kiowamada kixæya kiyawæx kiyæra koha koru koruvardart krufdæd nara nata nioga nionz nixi oki pæstan qisu ranak resa sarafæsta saxiri takonaki tawa tuæti tælomoya vardart viamæk vælkder yusi

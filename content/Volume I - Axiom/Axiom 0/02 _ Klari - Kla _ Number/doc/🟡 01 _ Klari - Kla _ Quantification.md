@@ -25,12 +25,13 @@ Each digit has its own pronunciation, but unlike other usual language, Astralica
 
 |     |     |        |        |        |        |
 | --- | --- | ------ | ------ | ------ | ------ |
-| x   | <   | +0     | +1     | +2     | +3     |
-| ^   | ^   | /o/    | /i/    | /æ/    | /a/    |
+|     |     | +0     | +1     | +2     | +3     |
+|     |     | /o/    | /i/    | /æ/    | /a/    |
 | 0   | /n/ | 0 /no/ | 1 /ni/ | 2 /næ/ | 3 /na/ |
 | 4   | /l/ | 4 /lo/ | 5 /li/ | 6 /læ/ | 7 /la/ |
 | 8   | /d/ | 8 /do/ | 9 /di/ | A /dæ/ | B /da/ |
 | C   | /t/ | C /to/ | D /ti/ | E /tæ/ | F /ta/ |
+<br>
 Normally we would just literally say the digits from left to right like how we would read out a bar code or a phone number.
 
 >[!example]
@@ -95,13 +96,15 @@ if we need to write or pronounce something that contains more than 16 digits, we
 
 ## /Klari/ > /Kla/
 
+![[Klari.png\|50]]![[empty_128.png\|50]]![[c-63-k.png\|25]]![[empty_128.png\|15]]![[c-52-l.png\|25]]![[v-870-a.png\|50]]![[c-83-r-EN.png\|25]]![[v-160-i.png\|50]]
+
 /Klari/ is used to represent "Quantification".
 The symbol is derived from the different "ones" from
 Quadrant Script, Binary Script, and Prime Factor Script.
 
 Sometimes we need this symbol or this concept to "quantify" some traits or concept
 
-![[Klari.png\|50]]
+
 
 >[!note] Pronunciation derivation
 >The pronunciation is inspired by
