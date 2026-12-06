@@ -11,7 +11,7 @@ a Dialect main spoken by Felis (Cat) Furries / Cyborg / Faunus
 \*very rare
 ( ) frequent
 
-![[cmc-naynchan-edited.png\|250]]
+![[cmc-naynchan-edited.png\|250]]![[Pasted image 20261206171244.png|270]]
 
 >[!note] pronunciation inspiration
 > "Kæt" + "Mau + "Næko" + "Gata" > "KæMaGaNæ"

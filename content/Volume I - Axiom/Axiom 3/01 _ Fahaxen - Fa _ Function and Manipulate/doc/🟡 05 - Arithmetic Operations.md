@@ -18,7 +18,9 @@ when we say special, we mean "they are predefined to be prefixed or infixed"
 | --- | --------------------------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |
 | m   | ![[opr_01-add.png\|100]]<br>/kla-mi/<br>addition    | ![[opr_03-mul.png\|100]]<br>/kla-mæ/<br>multiplication | ![[opr_06-pow.png\|100]]<br>/kla-ma/<br>tri        |
 | ŋ   | ![[opr_02-sub.png\|100]]<br>/kla-ŋi/<br>subtraction | ![[opr_04-div.png\|100]]<br>/kla-ŋæ/<br>division       | ![[opr_05-mod.png\|100]]<br>/kla-ŋa/<br>modulation |
-luckily, the "PEMDAS" rule works here. This means that parenthesis are needed to rearrange the priority.
+
+luckily, the "PEMDAS" rule works here.
+This means that parenthesis are needed to rearrange the priority.
 
 |                                           |                                           |
 | ----------------------------------------- | ----------------------------------------- |

@@ -11,7 +11,7 @@ a Dialect mainly spoken by Canids Furries / Cyborgs
 ( ) very frequenct
 
 ![[Canids.jpg\|250]]![[mamehinata.jpg\|250]]
-
+![[13-book-pic - Cropped - Copy.png|500]]
 
 >[!note] pronunciation inspiration
 > "Quæn" + "Inu" + "kainikos" > "Kainuqu"
