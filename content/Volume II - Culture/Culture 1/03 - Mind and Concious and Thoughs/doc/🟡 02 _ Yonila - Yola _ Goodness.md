@@ -18,13 +18,13 @@ However, /Yonila/ is abstract and subjective, so it cannot be treated as a deriv
 
 
 
-# the Opposite : Yonilu > Yolu / Buzoak _ Bad
+# the Opposite : Yonilu > Yolu / Bupfoak _ Bad
 
 "bad", "worse", "evil", "disaster", "catastrophic", etc, falls under this category
 
 in this case, this concept has 2 pronunciations
 - either we follow the pattern by flipping /a/ to /u/ to show the total opposite of Good
-- or we can use what [[🪴 01a _ Qion - Qionpa]] [[🪴 01a _ Hinorian - Nyarato]] [[🪴 01a _ Logos - Logese]] [[🪴 01a _ Elgia - Elgiarian]] agreed to made an exception : /Buzoak/
+- or we can use what [[🪴 01a _ Qion - Qionpa]] [[🪴 01a _ Hinorian - Nyarato]] [[🪴 01a _ Logos - Logese]] [[🪴 01a _ Elgia - Elgiarian]] agreed to made an exception : /Bupfoak/, here /pf/ is tied and extremely aspirated, /k/ here is pharengal, which is equivalent to IPA /xk/ tied. This can be cropped to /bu/
 
 ![[Yonilu.png\|100]]
 
@@ -32,6 +32,19 @@ in this case, this concept has 2 pronunciations
 >inspired by the Arabic word "nakmaktun"
 >which also looks like someone falling into their doom
 
+
+---
+
+# Level of respect
+
+sometimes words can contain level of respect to show admiration / hatress / respect etc.
+
+| Glyph                       | Pronunciation 2022 | Pronunciation 2026 | Glyph Derivation                                                        | refering to                                                  |
+| --------------------------- | ------------------ | ------------------ | ----------------------------------------------------------------------- | ------------------------------------------------------------ |
+| ![[Polite-00-bu.png\|50]]   | /bu/               | /bua/ or /$p^hua$/ | Arabic word "muqziz"                                                    | total disgust, extreme hate, absolute worst                  |
+| ![[Polite-01-buae.png\|50]] | /buæ/              | /buæ/              | Japanese word "Kisama"                                                  | the equivalance of "Kisama" in Japanese                      |
+| ![[Polite-02-ruae.png\|50]] | /ruæ/              | /yuæ/              | Japanese word "Tomodachi"                                               | slightly similiar to "baka" but with close friends & besties |
+| ![[Polite-03-rae.png\|50]]  | /ræ/               | /yua/              | Astralica word "kaxira" meaning "up", but this time with extra marking. | "Sir"/ "Lord", the highest respect                           |
 
 
 ---

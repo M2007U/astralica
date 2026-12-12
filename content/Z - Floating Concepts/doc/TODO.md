@@ -1,0 +1,3 @@
+- family member
+- teammates and friends
+- company and colleagues

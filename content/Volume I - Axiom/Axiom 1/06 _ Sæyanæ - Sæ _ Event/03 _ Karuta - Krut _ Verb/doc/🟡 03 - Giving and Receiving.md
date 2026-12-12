@@ -18,21 +18,35 @@ here we will use /Sva/ and /Svæ/ from [[🟡 01 - Request and Provide]]
 here we will use the modification charracter /æra/ and /æru/
 is some cases, it can be treated as "willingness"
 
-|                      |                      |
-| -------------------- | -------------------- |
-| ![[Circle4.png\|50]] | ![[Circle0.png\|50]] |
-| /æra/                | /æru/                |
-| Active               | Passive              |
+|                      |                                                      |
+| -------------------- | ---------------------------------------------------- |
+| ![[Circle4.png\|50]] | /æra/<br>**Active**<br>*caused by self*              |
+| ![[Circle0.png\|50]] | /æru/<br>**Passive**<br>*caused by someone else*<br> |
+
+## Slot : Good or Bad (Optional)
+here we will use /Yo/ and /Bu/ from [[🟡 02 _ Yonila - Yola _ Goodness]]
+one use case for this is to say sometimes giving / accepting / removed can be good or bad.
+
+>[!example]
+>"accepting a blessing" (get, good)
+>"getting a cold" (get, bad)
+>"robbed" (provide, passive, bad)
+>"healed, sickness removed" (removed, good)
+
 
 ---
 
-with these slots and values, so far we have the following vocabs :
+with these slots and values, so far we have the following possible 8 vocabs :
 
-|                                 |                                              |                                                     |     |                                 |                                              |                                          |     |
-| ------------------------------- | -------------------------------------------- | --------------------------------------------------- | --- | ------------------------------- | -------------------------------------------- | ---------------------------------------- | --- |
-| ![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle4.png\|50]] | /KuSvaɁæra/<br>"receive", "take", "snatch", "steal" |     | ![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle4.png\|50]] | /KuSvæɁæra/<br>"provide", "give","throw" |     |
-|                                 |                                              |                                                     |     |                                 |                                              |                                          |     |
-| ![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle0.png\|50]] | /KuSvaɁæru/<br>"infected"<br>                       |     | ![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle0.png\|50]] | /KuSvæɁæru/<br>"lose"                    |     |
+|                                                           |                                                                     |                                             |     |                                                           |                                                                     |                                                     |     |
+| --------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------- | --- | --------------------------------------------------------- | :-----------------------------------------------------------------: | --------------------------------------------------- | --- |
+| ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle0.png\|50]]<br>![[Yonilu.png\|50]] | /KuSvæɁæruBu/<br>"robbed, stolen, lost"     |     | ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle0.png\|50]]<br>![[Yonila.png\|25]] | /KuSvæɁæruYo/<br>"healed, cleansed"                 |     |
+|                                                           |                                                                     |                                             |     |                                                           |                                                                     |                                                     |     |
+| ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle4.png\|50]]<br>![[Yonilu.png\|50]] | /KuSvæɁæraBu/<br>"spread, causing nuisance" |     | ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Respond.png\|50]]<br>![[Circle4.png\|50]]<br>![[Yonila.png\|25]] | /KuSvæɁæraYo/<br>"give, provide, contribute, bless" |     |
+|                                                           |                                                                     |                                             |     |                                                           |                                                                     |                                                     |     |
+| ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle0.png\|50]]<br>![[Yonilu.png\|50]] | /KuSvaɁæruBu/<br>"infected"                 |     | ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle0.png\|50]]<br>![[Yonila.png\|25]] | /KuSvaɁæruYo/<br>"accept, blessed"                  |     |
+|                                                           |                                                                     |                                             |     |                                                           |                                                                     |                                                     |     |
+| ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle4.png\|50]]<br>![[Yonilu.png\|50]] | /KuSvaɁæraBu/<br>"steal, rob"               |     | ![[empty_128.png\|25]]<br>![[verb_modern - thin.png\|50]] | ![[Request.png\|50]]<br>![[Circle4.png\|50]]<br>![[Yonila.png\|25]] | /KuSvaɁæraYo/<br>"receive, get, achieve"            |     |
 
 
 
