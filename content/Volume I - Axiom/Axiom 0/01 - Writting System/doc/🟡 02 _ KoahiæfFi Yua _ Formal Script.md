@@ -1,6 +1,16 @@
-If the Ancient script is somehow equivalent to the Greek letters or Runes, then the Formal Script is somehow equivalent to TimesNewRoman,this is used for Formal Letters or reports or declarations.
 
-Here you can see the characters and radicals are simplifying, with slightly lesser strokes.
+>[!info]
+>**Direction :**
+>from left to right, top to bottom
+>
+>**Structure :**
+>linear disconnected
+
+If the [[🟡 01 _ KoahiæfFi Takæflask _ Ancient Script]] is somehow equivalent to the Greek letters or Runes, then the Formal Script is somehow equivalent to Times New Roman, this is used for Formal Letters or reports or declarations. Here you can see the characters and radicals are simplifying, with slightly lesser strokes.
+
+---
+
+## Consonants
 
 |                                    |                             | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/110.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/130.png\|50]]<br>     | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/140.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/150.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/160.png\|50]]<br> |                                                                       |
 | ---------------------------------- | --------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------- |
@@ -13,14 +23,19 @@ Here you can see the characters and radicals are simplifying, with slightly less
 | ![[x-04-constantWind.png\|50]]<br> | blow<br>*(constant wind)*   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/121-f.png\|50]]f  |                                                                        |                                                                    |                                                                    | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/164-h.png\|50]]h  |                                                                       |
 | ![[x-05-voiced.png\|50]]<br>       | voiced<br>*(vibrate)*       | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/122-v.png\|50]]v  | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/134-z.png\|50]]z      | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/143-j.png\|50]]dʒ |                                                                    |                                                                    |                                                                       |
 
-and here are the vowels :
+---
 
-|                                                                   |                                                                   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/011-a.png\|50]]a | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/012-ae.png\|50]]æ  |                                                                     |
-| ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------- |
+## Vowels
+
+|                                                                              |                                                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/011-a.png\|50]]a | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/012-ae.png\|50]]æ  |                                                                                |
+| ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
 | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/023-y.png\|50]]j | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/022-i.png\|50]]i | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/021-e.png\|50]]ə | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/024-ei.png\|50]]ɪ  | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/025-eih.png\|50]]ø |
-|                                                                   |                                                                   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/031-o.png\|50]]o |                                                                     |                                                                     |
-|                                                                   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/033-w.png\|50]]w | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/032-u.png\|50]]u | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/034-uoo.png\|50]]ü |                                                                     |
-|                                                                   |                                                                   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/090.png\|50]]Ɂ   |                                                                     |                                                                     |
+|                                                                              |                                                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/031-o.png\|50]]o |                                                                                |                                                                                |
+|                                                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/033-w.png\|50]]w | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/032-u.png\|50]]u | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/034-uoo.png\|50]]ü |                                                                                |
+|                                                                              |                                                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/02_Frm/090.png\|50]]Ɂ   |                                                                                |                                                                                |
+
+>[!tip]
+>/Yua/ is derived from [[🟡 02 _ Yonila - Yola _ Goodness]] which is a level of respect : Highly respected, to some extent, it can also mean "formal" or "important"
 
 >[!note] the merge of /i/ and /ə/
 >in this phase, we can consider that

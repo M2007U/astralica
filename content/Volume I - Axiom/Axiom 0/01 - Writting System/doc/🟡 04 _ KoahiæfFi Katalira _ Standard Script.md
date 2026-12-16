@@ -1,5 +1,17 @@
 
-The upgraded version of the Casual Script, it is also considered to be the most complete script until 2026. This can be though as the beginner script. Usually used for handwritten notes or letters or stick pads, etc.
+>[!info]
+>**Direction :**
+>from left to right, top to bottom
+>
+>**Structure :**
+>linear disconnected
+
+The upgraded version of the [[🟡 03 _ KoahiæfFi Yawolo _ Casual Script]] ,
+it is also considered to be the most complete script until 2026. This can be though as the beginner script. Usually used for handwritten notes or letters or stick pads, etc. This is also the recommended script through out different scenarios : writing, education, research, business, gaming, art, etc.
+
+---
+
+## Consonants
 
 |                                 | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/110.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/130.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/130.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/150.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/160.png\|50]]<br> |                                                                                  |
 | ------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
@@ -11,6 +23,10 @@ The upgraded version of the Casual Script, it is also considered to be the most 
 | <br>blow<br>*(constant wind)*   | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/121-f.png\|50]]f  |                                                                               |                                                                               |                                                                               | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/164-h.png\|50]]h  |                                                                                  |
 | <br>voiced<br>*(vibrate)*       | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/122-v.png\|50]]v  | ![[133-z.png\|50]]z                                                           | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/143-j.png\|50]]dʒ |                                                                               |                                                                               |                                                                                  |
 
+---
+
+## Vowels
+
 |                                                                              |                                                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/011-a.png\|50]]a | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/012-ae.png\|50]]æ  |                                                                                |
 | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
 | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/023-y.png\|50]]j | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/022-i.png\|50]]i | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/021-e.png\|50]]ə | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/024-ei.png\|50]]ɪ  | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/04_Std/025-eih.png\|50]]ø |
@@ -21,3 +37,7 @@ The upgraded version of the Casual Script, it is also considered to be the most 
 
 >[!note] /ɔ/ and /ε/
 >influenced by English, we have 2 new vowels here.
+
+>[!tip]
+>This script is the selected standard script decided by the Katalira Institute, in this case, the Katalira Standard Script can be treated as the national Script for [[🪴🐞 04 - Kawakio - Sky Node]]
+

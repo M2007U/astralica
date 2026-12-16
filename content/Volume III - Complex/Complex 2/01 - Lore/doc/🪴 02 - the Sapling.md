@@ -2,7 +2,7 @@
 
 # New Begining
 
-The survivors of Qion, Elgiar, Hino, and Logos remained together aboard SkyNode.
+The survivors of Qion, Elgiar, Hino, and Logos remained together aboard [[🪴🐞 04 - Kawakio - Sky Node]]
 
 They had lost their homes, their cities, and many of their people.
 They could no longer simply return to the civilizations they once knew.
@@ -37,7 +37,7 @@ Something that could be understood by everyone living aboard their new home.
 
 # the Standardization
 
-The survivors began creating a standardized system of communication.
+The survivors began creating a standardized system of communication. They created an organization to keep track of every academic and historical records and standards , [[🪴🐞 05 - Katalira Institute]]
 
 They attempted to remove unnecessary irregularities inherited from their old civilizations and establish clear, consistent rules.
 

@@ -1,9 +1,16 @@
 
-this script is specifically designed with human oral cavity structure in mind,
-heavily referencing the International Phonetic Alphabet (IPA)
+>[!info]
+>**Direction :**
+>from left to right, top to bottom
+>
+>**Structure :**
+>linear disconnected
 
-The main idea here is to decompose every IPA letter into different parameters so that when ever we have what ever weird IPA letters, we can always build from the LEGO blocks we have here :
+This script is specifically designed with human oral cavity structure in mind, heavily referencing the International Phonetic Alphabet (IPA). ==The main idea here is to decompose every IPA letter into different parameters so that when ever we have what ever weird IPA letters, we can always build from the LEGO blocks we have here.== The consonants has 6 parameters, the vowel has 2.
 
+---
+
+## Consonants
 
 **cavity position**
 
@@ -41,9 +48,13 @@ The main idea here is to decompose every IPA letter into different parameters so
 | ------------------- | ------------------- | ------------------- |
 | ![[bol-01-vce.png\|50]] | ![[bol-02-asp.png\|50]] | ![[bol-03-rnd.png\|50]] |
 
-as how there pieces combine, we will be looking into it in [[🟡 07 - K6V3]]
+as how there pieces combine, we will be looking into it in [[🟡 07 _ KoahiæfFi Rilæ Runa _ K6V3 Script]]
 
-as for the vowels, it is the same as [[🟡 05 - K2V2]] :
+---
+
+## Vowels
+
+it is the same as how [[🟡 05 _ KoahiæfFi Rinæ Runæ _ K2V2 Script]] constructs the vowels.
 
 |               | -4                | -3                | -2                | -1                | 0    | 1                 | 2                 | 3                 | 4                 |
 | ------------- | ----------------- | ----------------- | ----------------- | ----------------- | ---- | ----------------- | ----------------- | ----------------- | ----------------- |

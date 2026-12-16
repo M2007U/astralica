@@ -1,8 +1,13 @@
+
 In Astralica, all the letters were made according to a rule/pattern.
 
 Astralica was started back at 2020, along the time, many different scripts has been made and discarded, during the process, new letters are added but here (this post) are the final types of scripts.
 
-Astralica, like English, writes from left to right, top to bottom
+>[!faq] What is /KoahiæfFi/ ?
+>refer to [[🟡 04 _ Kosra Hækios Fina - Koahiæf - Hiæf _ Words]]
+>technically, this should go under a more later chapter, but since it is one of the important building blocks of this documentation, we move it to the front as Axoim 0
+>
+
 
 ---
 ## Terminology Shortcut

@@ -1,5 +1,16 @@
 
+>[!info]
+>**Direction :**
+>from left to right, top to bottom
+>
+>**Structure :**
+>linear disconnected
+
 If you were to look at both Ancient script and Formal script, you can see there are way too many strokes, such that it will take a long time to write the whole sentence. That's why the casual script is the simplified version of the letters, it is meant to be simple, cute, but still elegant at the same time.
+
+---
+
+## Consonants
 
 |                                    |                             | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/110.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/130.png\|50]]<br>     | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/130.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/150.png\|50]]<br> | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/160.png\|50]]<br> |                                                                       |
 | ---------------------------------- | --------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | --------------------------------------------------------------------- |
@@ -15,6 +26,9 @@ If you were to look at both Ancient script and Formal script, you can see there 
 >[!note] /s $ts^h$ z/ and /ʃ tʃ dʒ/ share the same radical ?
 >until this phase, the concept between these 2 columns is : the one on the left uses the teeth at the front, while the one on the right uses both sides of the jaw, so you can see the markings appears on one side or both sides (crossing the radical)
 
+---
+
+## Vowels
 
 |                                              |                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/011-a.png\|50]]a | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/012-ae.png\|50]]æ  |                                                |
 | -------------------------------------------- | -------------------------------------------- | -------------------------------------------- | ---------------------------------------------- | ---------------------------------------------- |
@@ -22,3 +36,6 @@ If you were to look at both Ancient script and Formal script, you can see there 
 |                                              |                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/031-o.png\|50]]o |                                                |                                                |
 |                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/033-w.png\|50]]w | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/032-u.png\|50]]u | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/034-uoo.png\|50]]ü |                                                |
 |                                              |                                              | ![[Volume I - Axiom/Axiom 0/01 - Writting System/img/03_Csl/090.png\|50]]Ɂ   |                                                |                                                |
+>[!tip]
+>/Yawolo/ is derived from [[🟡 03 _ Qimokasin Ara - Qimara _ Emotions]] which can mean "casual","slightly relaxed, not good nor bad, but slightly swift"
+

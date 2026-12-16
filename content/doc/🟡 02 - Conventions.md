@@ -7,5 +7,5 @@
 	- 😎 documents that are meant for reminders but not meant to be published
 - **word pronunciations**
 	- Astralica pronunciations will be in between slashes
-	- orthography is listed here : [[🟡 00 - Writting System]]
+	- orthography is listed here : [[🟡 00 _ KoahiæfFi _ Writting System]]
 	- When ever we see "/.../ > /.../ > /.../", it means that we start with the Etymology with the root word, and then see how it is cropped and evolved and mutated to get a shorter pronunciation

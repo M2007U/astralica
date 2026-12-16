@@ -14,6 +14,7 @@ In particular, **Elgiar and Hino** had been working together on an ambitious pro
 
 **SkyNode**
 *a massive moving city designed to travel through the sky without a concrete formation.*
+refer to [[🪴🐞 04 - Kawakio - Sky Node]]
 
 Qion and Logos also contributed to the project,
 providing technology, experiment results, knowledge, and resources.
